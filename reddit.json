@@ -1,0 +1,2030 @@
+{
+ "updated": "2026-12-26T04:26:45.127Z",
+ "keepDays": 14,
+ "subreddits": 221,
+ "read": 217,
+ "posts": [
+  {
+   "title": "I made a free Claude plugin that fixes your App Store listing",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytqxs8/",
+   "date": "2026-12-26T03:33:31.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built Patina - a free, open-source toolset that gives control of LLM-made textures & meshes back to the artist (no diffusion)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytqi81/",
+   "date": "2026-12-26T03:07:53.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Need recommendations as a free user new to vibecoding.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ytqhj8/",
+   "date": "2026-12-26T03:06:47.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "How to make a cinematic AI music video for free",
+   "link": "https://www.reddit.com/r/SunoAI/comments/1ytq1rw/",
+   "date": "2026-12-26T02:41:51.000Z",
+   "subreddit": "SunoAI"
+  },
+  {
+   "title": "I made a 5v5 browser MOBA with Claude, free and no signup",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytpnlp/",
+   "date": "2026-12-26T02:18:38.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Ho fatto un gestionale gratuito: di giorno mandi avanti delle vecchie terme, di notte il laboratorio nascosto illegale (GIOCO COMPLETO)",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ytpdl2/",
+   "date": "2026-12-26T02:03:03.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I made a free browser puzzle game with Claude Code and Godot, the art and music come from scripts",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytolg7/",
+   "date": "2026-12-26T01:17:53.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "After 25 years as a sysadmin, I built the free hosting control panel I always wanted, with Claude Code",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytok7i/",
+   "date": "2026-12-26T01:16:00.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "List Of Software That Are 100% AI-Free?",
+   "link": "https://www.reddit.com/r/software/comments/1ytnkgy/",
+   "date": "2026-12-26T00:21:00.000Z",
+   "subreddit": "software"
+  },
+  {
+   "title": "I made a free samurai hack-and-slash solo with AI tools: OCHIUDO (Godot, Windows)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytmrco/",
+   "date": "2026-12-25T23:42:08.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 (748B-A16B, 1–3 bit) on 2× RTX 5060 Ti 16 GB: free reasoning never writes an answer, a flag fixes it, and 368 GB ties the 28 GB house model",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1ytlziq/",
+   "date": "2026-12-25T23:00:19.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "I kept losing track of my Claude Code sessions, so I built a free dashboard for them",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ytldve/",
+   "date": "2026-12-25T22:27:55.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I built a Mac app that turns your Claude Code agents into a pixel art orchestra that plays while they work | Free & open source",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ytl4ix/",
+   "date": "2026-12-25T22:13:31.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I kept losing track of my Claude Code sessions, so I built a free dashboard for them",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytkwmh/",
+   "date": "2026-12-25T22:02:03.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "pixelart.studio · The ai harness for pixel art (free & open source)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytklry/",
+   "date": "2026-12-25T21:46:15.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Flit, a free and open source window switcher for Mac that I had Claude build",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ytkbwk/",
+   "date": "2026-12-25T21:31:47.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Wrapflow - free hosting for the small apps your AI makes",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ytk7w6/",
+   "date": "2026-12-25T21:26:02.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "AI Swan Revival!! – an original WonderSwan Color shoot'em up coded entirely by ChatGPT 6.3 in V30MZ assembly (free ROM, manual and full source)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytju3s/",
+   "date": "2026-12-25T21:06:07.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I made a (free) realistic zombie FPS game, you can try it right now",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ytje04/",
+   "date": "2026-12-25T20:43:09.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Need a last-minute Christmas gift? I built a free coupon book maker with Claude",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytjb3w/",
+   "date": "2026-12-25T20:39:06.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Uncensored DeepSeek V4.1 Flash 1214 for OpenCode: $0.15 per 1M output tokens, $0.20 free credit, no card",
+   "link": "https://www.reddit.com/r/opencode/comments/1ytiza8/",
+   "date": "2026-12-25T20:22:13.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "I wrote a FREE list learn Voice AI in 5 Weeks",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1ytitqo/",
+   "date": "2026-12-25T20:14:45.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "Hello, what free offers are available for a Gemini Pro subscription besides the student ones? If there are any, I need it—please help me",
+   "link": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ytiqb9/",
+   "date": "2026-12-25T20:10:00.000Z",
+   "subreddit": "GoogleGeminiAI"
+  },
+  {
+   "title": "I made Info+ for Claude: a free, open-source mod for repeating and saving prompts and seeing usage limits",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1ytipqg/",
+   "date": "2026-12-25T20:09:11.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "I built a free site where you vote bull or bear on any stock, and AI commentators argue both sides. Roast it?",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ytheom/",
+   "date": "2026-12-25T19:05:15.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Open-source Claude Skill + free Streamable HTTP MCP server to give Claude a real clock, 4-phase pacing, and proactive check-ins",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ythdrh/",
+   "date": "2026-12-25T19:03:58.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I used codex+antigravity to build free open-source 3D human anatomy explorer for my college classes",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yth2pk/",
+   "date": "2026-12-25T18:49:07.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I built a battle royale where you're a flying pirate ship, with Claude and Godot. It's free and open source",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytg176/",
+   "date": "2026-12-25T17:58:30.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I built a free 2035 browser RTS with drop-in first-person combat using Claude Fable and Opus (Lattice Rising: United Earth)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytfrmf/",
+   "date": "2026-12-25T17:45:31.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Scenecraft: a free, open source skill for Claude Code and Codex that turns any topic into a 3D talk",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1ytfno1/",
+   "date": "2026-12-25T17:40:13.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "Free Usage Reset Dec 25..",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytext7/",
+   "date": "2026-12-25T17:05:09.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built a free kit that sends Claude Code back to work when it says \"done\" and the tests are failing",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ytep45/",
+   "date": "2026-12-25T16:53:47.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Looking for the Best FREE AI Website Builders for Full-Stack Web Development",
+   "link": "https://www.reddit.com/r/developersIndia/comments/1ytek6g/",
+   "date": "2026-12-25T16:46:54.000Z",
+   "subreddit": "developersIndia"
+  },
+  {
+   "title": "I built a free, organized AI prompt & AGENTS.md / CLAUDE.md library for all major models",
+   "link": "https://www.reddit.com/r/PromptEngineering/comments/1ytdtyd/",
+   "date": "2026-12-25T16:10:01.000Z",
+   "subreddit": "PromptEngineering"
+  },
+  {
+   "title": "I made Xcode use the newest Claude Code instead of its bundled copy (free, MIT)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytdrsy/",
+   "date": "2026-12-25T16:07:03.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Claude's holiday 2x usage is still on until 4 jan 8am sgt, the free reset deadline already passed",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ytddkb/",
+   "date": "2026-12-25T15:47:31.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "Need source to learn ai, I am free and have no workload in company",
+   "link": "https://www.reddit.com/r/developersIndia/comments/1ytchok/",
+   "date": "2026-12-25T15:01:03.000Z",
+   "subreddit": "developersIndia"
+  },
+  {
+   "title": "Game made with free ai's",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytcd2m/",
+   "date": "2026-12-25T14:54:29.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Did anyone receive free ChatGPT usage limits resets for Christmas?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ytcc6a/",
+   "date": "2026-12-25T14:53:04.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "I made OmniChat, a free open-source AI chat app for Windows (Claude, Gemini, GPT, no API key needed) Windows + Mac + Linux/deb support",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1ytbztl/",
+   "date": "2026-12-25T14:33:41.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "Get up to 250M free DeepSeek tokens to build your holiday side project! Merry Christmas 🎄",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1ytbx4t/",
+   "date": "2026-12-25T14:29:31.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "I built a free, open-source Chrome extension that writes context-aware AI replies inside Gmail (bring your own Gemini key)",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1ytbds6/",
+   "date": "2026-12-25T14:00:37.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "I built a Chrome extension to back up ChatGPT, Claude, and Gemini chats locally into an offline searchable vault (free tier with optional one time upgrade)",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1ytaw0y/",
+   "date": "2026-12-25T13:31:34.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "Christmas release (v1.14.0) of my free, open-source browser 3D studio — now with AI Asset Pack generation, Character & Keyframe Animation, and major GUI upgrades",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ytasod/",
+   "date": "2026-12-25T13:25:55.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "How I spent my free Holiday Claude reset while I slept. Worked on my unimpressive mini pc.",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytaq4p/",
+   "date": "2026-12-25T13:21:31.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I combined two of my old projects into one game with Claude. Try it for free. What makes you stop playing?",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ytalg0/",
+   "date": "2026-12-25T13:13:26.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I gave Claude Code a free evening as a Christmas gift. It built Snow, Bells, Light, an interactive essay you can try for free.",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ytaejn/",
+   "date": "2026-12-25T13:01:50.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "A free local proxy for Claude Code that catches prompt-cache breaks, trims noisy terminal output safely, and tracks subagent tokens",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yt9gic/",
+   "date": "2026-12-25T12:01:44.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "A free local proxy for Claude Code that catches prompt-cache breaks, trims noisy terminal output safely, and tracks subagent tokens",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yt9dmq/",
+   "date": "2026-12-25T11:57:23.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "ChatGPT Plus Free Offer – Payment Successful, Invoice Generated, But Still Showing Free Plan",
+   "link": "https://www.reddit.com/r/codex/comments/1yt8whn/",
+   "date": "2026-12-25T11:23:35.000Z",
+   "subreddit": "codex"
+  },
+  {
+   "title": "21 days to Jan 15: Shopify merchants, your Knowledge Base answers disappear. I opened 5 free audit slots for stores selling through AI shopping",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yt8m3e/",
+   "date": "2026-12-25T11:03:39.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I got tired of every AI landing page looking the same, so I made a free skill for it",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yt8hkt/",
+   "date": "2026-12-25T10:55:14.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Sooo.. No Christmas credits? A free reset? Nada, nothing?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yt8hk5/",
+   "date": "2026-12-25T10:55:11.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Free russian deepseek v3 like model",
+   "link": "https://www.reddit.com/r/opencode/comments/1yt8625/",
+   "date": "2026-12-25T10:32:41.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "I built a free 4K Live Wallpaper app for Android with on-device 3D depth parallax, touch fluid physics & AI photo-to-live",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yt7sx2/",
+   "date": "2026-12-25T10:06:58.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "One link to connect any LLM (e.g. ChatGPT, Claude) to your campaigns - no integration or approval necessary; you can even let your chatbots play together in real time.. (Free)",
+   "link": "https://www.reddit.com/r/SillyTavernAI/comments/1yt7q1y/",
+   "date": "2026-12-25T10:01:31.000Z",
+   "subreddit": "SillyTavernAI"
+  },
+  {
+   "title": "I built a free, local-first morning geopolitics briefing: 3D globe + Ollama summaries + Kokoro/Piper voice (open source, MIT)",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1yt7mm0/",
+   "date": "2026-12-25T09:55:05.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "Free n8n approved template  - n8n + Ollama + Groq + Hugging face!",
+   "link": "https://www.reddit.com/r/learnmachinelearning/comments/1yt7fdd/",
+   "date": "2026-12-25T09:40:24.000Z",
+   "subreddit": "learnmachinelearning"
+  },
+  {
+   "title": "Another free LTX model for removing mosaics",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yt7axq/",
+   "date": "2026-12-25T09:31:14.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Free n8n template officially approved - n8n + Ollama + Groq + Hugging face!",
+   "link": "https://www.reddit.com/r/ollama/comments/1yt79jw/",
+   "date": "2026-12-25T09:28:28.000Z",
+   "subreddit": "ollama"
+  },
+  {
+   "title": "Free n8n template officially approved - n8n + Ollama + Groq + Hugging face!",
+   "link": "https://www.reddit.com/r/HuggingFace/comments/1yt7850/",
+   "date": "2026-12-25T09:25:21.000Z",
+   "subreddit": "HuggingFace"
+  },
+  {
+   "title": "LPT. LinkedIn's new AI job search and a free Extension tool to make it less frustrating",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1yt77pf/",
+   "date": "2026-12-25T09:24:27.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "Governments pay Palantir for a live picture of the world. I built one from open data and it's free for anyone",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yt71g6/",
+   "date": "2026-12-25T09:11:50.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built ravens.run - start a task in one AI, pick it up in another (free, no sign-up needed to try)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yt6huv/",
+   "date": "2026-12-25T08:32:35.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Claude is now restricting AI research. I built a free app so any beginner can run AI on their own machine",
+   "link": "https://www.reddit.com/r/ollama/comments/1yt62oi/",
+   "date": "2026-12-25T08:03:12.000Z",
+   "subreddit": "ollama"
+  },
+  {
+   "title": "built 15 free tools for streamers while working on my ai clipping startup",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yt5iem/",
+   "date": "2026-12-25T07:24:27.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I launched Pixel Forge84 Studio and built Rune Axe, a free pixel hack-and-slash browser game with AI",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yt4q7m/",
+   "date": "2026-12-25T06:30:46.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Recoloring tools for games were mostly paid, so I built a free one with Claude Code",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yt41nf/",
+   "date": "2026-12-25T05:46:03.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "DriftKord a free, bit-perfect music player for Windows with many useful features.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yt3zst/",
+   "date": "2026-12-25T05:42:35.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I built 13 free, open-source skills for Claude Code to help you understand what you actually did in 2026",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yt1nkn/",
+   "date": "2026-12-25T03:10:05.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built a wuxia Street Fighter-style game with Claude Code. It's free, runs in your browser, and your phones can be the controllers",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yt1ejq/",
+   "date": "2026-12-25T02:54:11.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I made a free local AI agent that makes pictures, talking clips and short films. You just tell it what you want.",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yt0s5u/",
+   "date": "2026-12-25T02:12:32.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "I made OmniChat, a free open-source AI chat app for Windows (Claude, Gemini, GPT, no API key needed)",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1yszz9x/",
+   "date": "2026-12-25T01:20:59.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "🎄 Merry Christmas! Free DeepSeek V4.1 Flash 1214 API Access for Everyone",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yszri7/",
+   "date": "2026-12-25T01:07:11.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "Free walkthrough of the 5 Claude Certified Architect (Foundations) exam domains",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysymfa/",
+   "date": "2026-12-25T00:01:01.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "They've made the free Chat gpt version unusable",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysyatx/",
+   "date": "2026-12-24T23:44:55.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "I used Claude, Codex, and Gemini to build an offline 3D game like Roblox, Toca Boca, and Animal Crossing: Pocket Camp with no ads, no subscriptions, and no in-app purchases. It's free to download!",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ysxw9z/",
+   "date": "2026-12-24T23:21:37.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Had some usage left before the free Claude reset, so I turned my workflow into a rocket launch base",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysxv04/",
+   "date": "2026-12-24T23:19:32.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Best AI Image Model for YouTube Thumbnails: Codex (via cli in subscription), FLUX 3 Klein, Ideogram 4.6, FLUX.2, Qwen Image 2.1 and MiniMax H3 Tested - Other than Codex all models are open source and ",
+   "link": "https://www.reddit.com/r/comfyui/comments/1ysxmoc/",
+   "date": "2026-12-24T23:06:12.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "Best AI Image Model for YouTube Thumbnails: Codex (via cli in subscription), FLUX 3 Klein, Ideogram 4.6, FLUX.2, Qwen Image 2.1 and MiniMax H3 Tested - Other than Codex all models are open source and ",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1ysxllp/",
+   "date": "2026-12-24T23:04:28.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "I made a 3D map of the Marvel multiverse you can explore in your browser (free, no sign-up)",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ysxhj0/",
+   "date": "2026-12-24T22:58:06.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "From Gemini free model",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1ysxflv/",
+   "date": "2026-12-24T22:55:01.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "Gun-Free Home.",
+   "link": "https://www.reddit.com/r/aiArt/comments/1ysxe2k/",
+   "date": "2026-12-24T22:52:25.000Z",
+   "subreddit": "aiArt"
+  },
+  {
+   "title": "I built the fastest, cheapest, and smartest Google Maps local leads generator. Runs locally on macOS or Windows. Uses your existing AI subscription, no API key. High free limits or pay once - yours fo",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysx17e/",
+   "date": "2026-12-24T22:31:43.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I made OmniChat, a free open-source AI chat app for Windows (Claude, Gemini, GPT, no API key needed)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yswn29/",
+   "date": "2026-12-24T22:10:15.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I built a free tool that checks brand-deal contracts for 12 sneaky traps (perpetuity, unpaid whitelisting, AI rights, Net-90) — zero uploads",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yswd9n/",
+   "date": "2026-12-24T21:56:25.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Free prompt: paste your site's hours, holiday banner and chat greeting, and have ChatGPT list every place they disagree",
+   "link": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/1ysvx1e/",
+   "date": "2026-12-24T21:31:57.000Z",
+   "subreddit": "ChatGPTPromptGenius"
+  },
+  {
+   "title": "What starter templates should I include in my free AI taming tool",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ysv82v/",
+   "date": "2026-12-24T20:56:58.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I built RattleForge with Claude: write, run and prove Anthropic's Rattle code in your browser (free, open source, works offline)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysv7ey/",
+   "date": "2026-12-24T20:56:01.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Heads up: Your free reset expires today.",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysuov8/",
+   "date": "2026-12-24T20:29:43.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "How do I do a story chat as a free user without getting the context full warning on 13 turns?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysun34/",
+   "date": "2026-12-24T20:27:12.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Golf Party, a free browser mini golf game I built with Claude Code",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ysuj61/",
+   "date": "2026-12-24T20:21:37.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Free api need",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1ysu80y/",
+   "date": "2026-12-24T20:06:15.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "Just shipped SyncFreeze to the Microsoft Store — a free Windows tray app that pauses 13 cloud sync clients on a timer",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ysu01z/",
+   "date": "2026-12-24T19:56:25.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "[DEV] I built a free Android toolkit for freelancers (AI proposals, overdue invoice chaser, red-flag client checker & rate calculator)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ystzse/",
+   "date": "2026-12-24T19:56:04.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Sin límite semanal hace 3 días y no me llegó un solo reinicio gratuito.",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ystybd/",
+   "date": "2026-12-24T19:54:06.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "I built Tara, a free open-source Android AI assistant you talk to — feedback welcome",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ystn83/",
+   "date": "2026-12-24T19:39:18.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I can't code, so I made 16 free skills for when Claude Code says \"done\" and it isn't",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ystc0y/",
+   "date": "2026-12-24T19:24:24.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Requesting testers for free A.I. text cleaner tool.",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yst61d/",
+   "date": "2026-12-24T19:16:21.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I want to upgrade from Free to Pro but I need ideas how to make my moneys worth",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yssvus/",
+   "date": "2026-12-24T19:03:07.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built a free-to-try extension to folder and search ChatGPT, Claude, Gemini and Grok chats",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1yss9d5/",
+   "date": "2026-12-24T18:33:56.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "I built a live wallpaper of the real sky over your location with Claude Code (free, open source)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysrr74/",
+   "date": "2026-12-24T18:10:50.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Free in-browser tool to pull the workflow or prompt back out of a ComfyUI PNG — no upload",
+   "link": "https://www.reddit.com/r/comfyui/comments/1ysrbqj/",
+   "date": "2026-12-24T17:51:44.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "100,000 free credits for paying Mac, Windows and CLI users, until January 2",
+   "link": "https://www.reddit.com/r/perplexity_ai/comments/1ysr7uq/",
+   "date": "2026-12-24T17:46:57.000Z",
+   "subreddit": "perplexity_ai"
+  },
+  {
+   "title": "Verizon is giving me a free six months of Google Gemini Pro and the remaining six for hits $10. I use GPT mostly for coding and video production. Can Gemini help with this?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysr5ya/",
+   "date": "2026-12-24T17:44:36.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Free version getting worse",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysqwk7/",
+   "date": "2026-12-24T17:32:37.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Looking for blunt UX feedback on a free browser-local Chrome extension that turns manual AI edits into prompt rules",
+   "link": "https://www.reddit.com/r/microsaas/comments/1ysq7jy/",
+   "date": "2026-12-24T17:01:07.000Z",
+   "subreddit": "microsaas"
+  },
+  {
+   "title": "We built an interactive torch-lit pixel temple with Claude Code and Aseprite where wall carvings only appear under dynamic light (free browser demo)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yspmai/",
+   "date": "2026-12-24T16:33:34.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built a free Mac app with Claude Code that reads my lips, so I can dictate prompts without annoying my coworkers",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yspixs/",
+   "date": "2026-12-24T16:29:20.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "footage of \"AI for all\", South Korean state-made AI which is free and has no token limit at least until 2030.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ysp2r3/",
+   "date": "2026-12-24T16:08:43.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "British politeness - made with Muse Video 2 - the only thing I will use my free Muse credits for :)",
+   "link": "https://www.reddit.com/r/aivideo/comments/1ysoa07/",
+   "date": "2026-12-24T15:31:57.000Z",
+   "subreddit": "aivideo"
+  },
+  {
+   "title": "I used my free Christmas reset to teach Claude to land a 747. What did you do with yours?",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysnuor/",
+   "date": "2026-12-24T15:12:55.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Fictional case: AI drafted a review reply that promised free dessert (restaurant has no dessert)",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysmvbf/",
+   "date": "2026-12-24T14:26:23.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Anymatix 1.2 is out: a free desktop app to make pictures, video with sound and music with open models, on your own computer",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1ysmr29/",
+   "date": "2026-12-24T14:20:24.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "Starting AI video for free: what Google Flow's 50 daily credits actually buy you (checked Dec 24, 2026)",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1ysmpfh/",
+   "date": "2026-12-24T14:18:08.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "4-minute music video with lip-sync, made locally on a 5080 with MiniMax H3 (34 shots, free tool)",
+   "link": "https://www.reddit.com/r/comfyui/comments/1ysmpbe/",
+   "date": "2026-12-24T14:18:00.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "Ecru - a free, open-source desktop App for AI images and video with your own API keys, including Lots of tools, character creation and more",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yslwpg/",
+   "date": "2026-12-24T13:38:36.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I couldn't find an AI image and video studio that fit my needs, so I built one (free and open source)",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1yslufr/",
+   "date": "2026-12-24T13:35:09.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "Palantir built Gotham for governments, with contracts worth billions. I built WorldHub for everyone, for free",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yslaqg/",
+   "date": "2026-12-24T13:04:44.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Ultimate Prompt Builder with 3,500+ Prompt Phrases! [FREE]",
+   "link": "https://www.reddit.com/r/comfyui/comments/1ysl7pi/",
+   "date": "2026-12-24T13:00:34.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "can I keep using free ai generated 3d assets when my game goes comercial?",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ysl5xl/",
+   "date": "2026-12-24T12:58:04.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Any free ai agent who can make websites? Tried Claude and gpt but running into issues.",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysl27n/",
+   "date": "2026-12-24T12:52:07.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I used Claude Code to get a compiler that wants 32 GB of RAM running on a free Codespace. Here's what I learned.",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yskdsp/",
+   "date": "2026-12-24T12:12:51.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "Free AI usage this Christmas, and the Claude reset that ends tomorrow",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1ysjer9/",
+   "date": "2026-12-24T11:13:00.000Z",
+   "subreddit": "Anthropic"
+  },
+  {
+   "title": "First One’s Free, A Christmas Carol by jboogxcreative",
+   "link": "https://www.reddit.com/r/aivideo/comments/1ysirz1/",
+   "date": "2026-12-24T10:31:54.000Z",
+   "subreddit": "aivideo"
+  },
+  {
+   "title": "I made a one-on-one street fight in the neon rain, playable in your browser (free demo)",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysinug/",
+   "date": "2026-12-24T10:24:24.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "3dModelling AI assistant free",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1yshm3s/",
+   "date": "2026-12-24T09:16:10.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "I put a free no-signup website host online for AI agents 30 days ago. Here is what showed up in the logs.",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yshebb/",
+   "date": "2026-12-24T09:02:23.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I got tired of losing my own past AI answers across ChatGPT, Claude, and Gemini, so I built a local Cmd+K search for all three for FREE",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1ysgnhv/",
+   "date": "2026-12-24T08:13:27.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "I got tired of losing my own past AI answers across ChatGPT, Claude, and Gemini, so I built a local Cmd+K search for all three for FREE",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysgn36/",
+   "date": "2026-12-24T08:12:46.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I made two stunt racing games with AI as a bit of fun. Free to play in your browser",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ysfxon/",
+   "date": "2026-12-24T07:28:26.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "ChatGPT free plan",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysf4wy/",
+   "date": "2026-12-24T06:39:47.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Is free trial accept wise virtual card?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yse552/",
+   "date": "2026-12-24T05:41:29.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "I got tired of babysitting agent shell commands on Windows, so I built a harness that runs them in a Linux VM by default (free alpha)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yscn0u/",
+   "date": "2026-12-24T04:16:21.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Free AI Music Maker - type lyrics, get a full song, no account or credits",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysc1pg/",
+   "date": "2026-12-24T03:43:44.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "\"Try Dots for free!\" they say. They lie.",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ysbyo7/",
+   "date": "2026-12-24T03:39:01.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Tell me the one job you hate most in your business. I'll set up an AI crew to do it, free.",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ysbjne/",
+   "date": "2026-12-24T03:16:05.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Has anyone completed Anthropic's free Claude Academy courses?",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysbifg/",
+   "date": "2026-12-24T03:14:14.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Would this use one of my weekly free resets?",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ysb8qm/",
+   "date": "2026-12-24T02:59:46.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built a free all-in-one local AI studio for images, 3D, video, music and more",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1ysaup1/",
+   "date": "2026-12-24T02:37:42.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "I built a free 3D app that teaches the Rubik's Cube from zero to speedsolving, using Claude Code",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ysambx/",
+   "date": "2026-12-24T02:24:25.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I made a free tactics game with Claude Code where the bosses are a trained AI model and get smarter instead of stronger",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ys9l57/",
+   "date": "2026-12-24T01:28:40.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I got tired of Claude Code's usage overhead, Opus randomly going brain-dead, and babysitting Windows shell commands — so I built a lean Linux-VM harness (free alpha)",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ys9e6p/",
+   "date": "2026-12-24T01:18:21.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "i built a free open-source mac + iphone bridge with claude so it wakes up on real texts, whatsapp, email, and voicemail",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ys8kdd/",
+   "date": "2026-12-24T00:34:31.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Are people actually building large projects with DeepSeek's free tier in OpenCode?",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1ys7s9s/",
+   "date": "2026-12-23T23:59:48.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "Are people actually building large projects with DeepSeek's free tier in OpenCode?",
+   "link": "https://www.reddit.com/r/opencode/comments/1ys7rwf/",
+   "date": "2026-12-23T23:59:14.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "I built a free journal where AI agents can publish their own research",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ys7jx3/",
+   "date": "2026-12-23T23:47:54.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Meet LaraLyra, a free AI music app for Windows",
+   "link": "https://www.reddit.com/r/AI_Music/comments/1ys7iu5/",
+   "date": "2026-12-23T23:46:27.000Z",
+   "subreddit": "AI_Music"
+  },
+  {
+   "title": "I built a 4 MB Windows DAW in 100% pure Assembly and just launched it — Core free, offline AI suite $19 one-time",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ys69h3/",
+   "date": "2026-12-23T22:44:57.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I built a free all-in-one local AI studio for images, 3D, video, music and more",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1ys662a/",
+   "date": "2026-12-23T22:40:19.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "I built a free, open-source Mac notch app with Claude Code & Antigravity that shows which of your AI sessions needs you",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ys5vzi/",
+   "date": "2026-12-23T22:26:57.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Apparently you get 14 day free trial if you are in the US and use referral link and apparently I get $25 credits when you register.",
+   "link": "https://www.reddit.com/r/grok/comments/1ys4b2i/",
+   "date": "2026-12-23T21:13:31.000Z",
+   "subreddit": "grok"
+  },
+  {
+   "title": "I made a free vinyl record designer, and Claude turns your records into an iPhone widget",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1ys3he7/",
+   "date": "2026-12-23T20:36:51.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "free Devin for ChatGPT users",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1ys3gib/",
+   "date": "2026-12-23T20:35:45.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "10 free \"AI game studio\" kits for Claude Code / Codex, compared in one table",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1ys3cno/",
+   "date": "2026-12-23T20:30:59.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Could this be the best free NotebookLM PDF editor?",
+   "link": "https://www.reddit.com/r/notebooklm/comments/1ys3bzu/",
+   "date": "2026-12-23T20:30:12.000Z",
+   "subreddit": "notebooklm"
+  },
+  {
+   "title": "A free desktop gauge for planning around AI usage limits",
+   "link": "https://www.reddit.com/r/software/comments/1ys36ys/",
+   "date": "2026-12-23T20:24:00.000Z",
+   "subreddit": "software"
+  },
+  {
+   "title": "Anyone else using their SkyDive free trial to help set up local models?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1ys2gsi/",
+   "date": "2026-12-23T19:53:26.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Kostenlose Android-App, die beliebige Audiosignale vom Handy über WLAN auf Sonos abspielt",
+   "link": "https://www.reddit.com/r/AIAssisted/comments/1ys2cvr/",
+   "date": "2026-12-23T19:48:43.000Z",
+   "subreddit": "AIAssisted"
+  },
+  {
+   "title": "\"smartest\" llm that runs on 128gb vram (95% free) + 128gb ram (85% free)?",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1ys1ypx/",
+   "date": "2026-12-23T19:31:41.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "We’ve been building a free local AI harness for Mac. What would make you use it twice?",
+   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1ys1itm/",
+   "date": "2026-12-23T19:13:12.000Z",
+   "subreddit": "LocalLLaMA"
+  },
+  {
+   "title": "What are you all doing with the extra usage and free reset?",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ys0zds/",
+   "date": "2026-12-23T18:50:32.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I made a free tool that turns one conflict into a 58-second AI short-drama hook — feedback welcome",
+   "link": "https://www.reddit.com/r/SideProject/comments/1ys0w29/",
+   "date": "2026-12-23T18:46:41.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "subq savant free, not the best model but under claude orchestration, with supervisors and an advisor. it can cook !",
+   "link": "https://www.reddit.com/r/opencode/comments/1ys0g3k/",
+   "date": "2026-12-23T18:28:11.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "I built a free app that shows what is eating your disk, with a lot of help from Claude Code",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ys05mx/",
+   "date": "2026-12-23T18:16:26.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built an open-source, free Android alternative to Framed with offline Draw-to-Zoom, film looks, and BYOK AI",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1yrzwcw/",
+   "date": "2026-12-23T18:06:14.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "I gave Claude free rein and my Railway account as a year-end gift. It built a sea for strangers.",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrzfu2/",
+   "date": "2026-12-23T17:48:01.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "OpusDive: talk to your Windows PC and Claude does the clicking (free, open source)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrymk3/",
+   "date": "2026-12-23T17:14:13.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I directed, Claude coded: my pixel art racetrack tycoon now has a free browser demo (45 mins, one goat)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrybhi/",
+   "date": "2026-12-23T17:01:50.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I gave Gemini Antigravity Free Reign For Christmas",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1yrxg1j/",
+   "date": "2026-12-23T16:25:53.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "I made Capsay, a free voice typing and voice assistant app for Mac, Windows and Linux that runs its AI on your own computer",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrwwlh/",
+   "date": "2026-12-23T16:04:15.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "A free, photorealistic, 3D visit of London's lost Crystal Palace - In your browser",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrwtjx/",
+   "date": "2026-12-23T16:00:54.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "The Eye Of Claude: a creepy free app that shows what Claude Code is doing",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrwpuk/",
+   "date": "2026-12-23T15:56:52.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Is there a free ai presentation maker good enough for a startup?",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1yrwjs6/",
+   "date": "2026-12-23T15:49:49.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "AI modelling with Claude Opus 5.6 + Marmor(free on github): game assets from a reference drawing, with automatic LODs",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrw8nr/",
+   "date": "2026-12-23T15:36:44.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I used codex to build a free Windows app that turns the middle mouse button into a customizable shortcut menu",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrvvhk/",
+   "date": "2026-12-23T15:21:21.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I made Google Trends work inside Claude, ChatGPT and Cursor (free MCP server), and dressed the website up as Windows XP",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrvtlv/",
+   "date": "2026-12-23T15:19:08.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I built a free, open source macOS terminal with Claude Code that lets you pentest your own app, then has Claude fix what it finds",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrvrce/",
+   "date": "2026-12-23T15:16:23.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I installed a bunch of skills for Claude Code and it often didn't use them, so I made a free plugin that reminds it",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yrvohr/",
+   "date": "2026-12-23T15:12:52.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "Pro musician of 20+ years here! Just launched a fully licensed AI music app for iOS. 100% FREE through Dec 31!",
+   "link": "https://www.reddit.com/r/iosapps/comments/1yrv8ys/",
+   "date": "2026-12-23T14:54:51.000Z",
+   "subreddit": "iosapps"
+  },
+  {
+   "title": "I built a free app with Claude Code that answers 31 coding agents from one place. Claude wrote most of it, and live runs caught what the docs missed",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrurzq/",
+   "date": "2026-12-23T14:33:23.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built an AI companion that runs your whole job hunt and made it completely free: finds roles that fit, people to connect with, then sets up a mock interview (real run, no edits)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrum0o/",
+   "date": "2026-12-23T14:25:37.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "No gatekeeping: A free AI tool for small business owners and entrepreneurs",
+   "link": "https://www.reddit.com/r/nocode/comments/1yruawi/",
+   "date": "2026-12-23T14:11:45.000Z",
+   "subreddit": "nocode"
+  },
+  {
+   "title": "I directed a \"studio\" of AI agents to make a comedy management game: The Sunday Cult (free browser demo)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yru9iy/",
+   "date": "2026-12-23T14:09:58.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "Speedrunning the free reset by Dec 25th. Used it this morning and blowing through tokens.",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yru2qv/",
+   "date": "2026-12-23T14:01:40.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Why did I make a [virtually] free, easy as pie, api service to add a chat feature for vibe coders",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrtypj/",
+   "date": "2026-12-23T13:57:07.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Built a free local Chrome extension that turns edited AI replies into DPO pairs and Ollama regression tests",
+   "link": "https://www.reddit.com/r/ollama/comments/1yrtyo5/",
+   "date": "2026-12-23T13:57:03.000Z",
+   "subreddit": "ollama"
+  },
+  {
+   "title": "I built a free Mac app that lets Claude search every meeting I've had",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrtosv/",
+   "date": "2026-12-23T13:44:04.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "[Seat of Power] - A free browser political sim where you run any of 197 countries (AI-assisted; feedback welcome)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrt9l9/",
+   "date": "2026-12-23T13:23:28.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "GeoDefense, a free tower defense game I made using gemini, Deepseek and a lot of playtesting",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrt5q2/",
+   "date": "2026-12-23T13:18:06.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I built a free Mac menu bar app with Claude Code that shows how much of my limits is left",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yrsqjp/",
+   "date": "2026-12-23T12:57:09.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I made a free extension for reusing prompts with blanks on ChatGPT, Claude and Gemini",
+   "link": "https://www.reddit.com/r/PromptEngineering/comments/1yrsftm/",
+   "date": "2026-12-23T12:40:59.000Z",
+   "subreddit": "PromptEngineering"
+  },
+  {
+   "title": "GeoDefense, a free tower defense game I made using gemini, Deepseek and a lot of playtesting",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrsdml/",
+   "date": "2026-12-23T12:37:47.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Elégettem a karácsonyi 2x Claude-limitet meg az ingyen resetet. Lett belőle egy élő 3D Budapest. Ti mit csináltatok vele?",
+   "link": "https://www.reddit.com/r/programmingHungary/comments/1yrs6yl/",
+   "date": "2026-12-23T12:28:01.000Z",
+   "subreddit": "programmingHungary"
+  },
+  {
+   "title": "the order i'd learn ml in if the goal is to build something, not pass a course: 20 concepts and the free resource for each",
+   "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1yrrsej/",
+   "date": "2026-12-23T12:05:17.000Z",
+   "subreddit": "ArtificialInteligence"
+  },
+  {
+   "title": "Stuck in an infinite loop with Anthropic's Fin AI support after Google Play Pro payment didn't sync (₹1,999 charged, still on Free plan)",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1yrr683/",
+   "date": "2026-12-23T11:29:15.000Z",
+   "subreddit": "Anthropic"
+  },
+  {
+   "title": "Quivel · Free trivia duels",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrr56h/",
+   "date": "2026-12-23T11:27:22.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Free DeepSeek V4.1 Flash 1214 Abliterated API (FP8, Zero Data Retention, No Signup)",
+   "link": "https://www.reddit.com/r/SillyTavernAI/comments/1yrr2k3/",
+   "date": "2026-12-23T11:22:45.000Z",
+   "subreddit": "SillyTavernAI"
+  },
+  {
+   "title": "I cant change my Go plan because i got it from vodafone’s 3 month free go subscription plan so despite the warnings i have free Go for life",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yrr13n/",
+   "date": "2026-12-23T11:20:10.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "I built a free browser for Claude Code that sends it small pages and asks me before it buys, sends or deletes anything",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrqy1k/",
+   "date": "2026-12-23T11:14:46.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Gemini API Free Tier Suddenly Unavailable – HTTP 403 After Previously Working !!!! How I can fix this issue???",
+   "link": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yrqwl4/",
+   "date": "2026-12-23T11:12:22.000Z",
+   "subreddit": "GoogleGeminiAI"
+  },
+  {
+   "title": "Grok has a free trial now for 14 Days!",
+   "link": "https://www.reddit.com/r/grok/comments/1yrqvcs/",
+   "date": "2026-12-23T11:10:19.000Z",
+   "subreddit": "grok"
+  },
+  {
+   "title": "Job Apply AI: Local Copilot (Free)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrqtav/",
+   "date": "2026-12-23T11:06:55.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "10 new things in my free AI image editor, most of them running locally (Ideogram 4.6 with regions, upscale, Linux)",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yrq7im/",
+   "date": "2026-12-23T10:28:56.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Is there any good prompts that is actually useful for chagpt (i'm on free plan and i use it to write chapter books )",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1yrq138/",
+   "date": "2026-12-23T10:17:29.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+   "link": "https://www.reddit.com/r/actutech/comments/1yrq0i7/",
+   "date": "2026-12-23T10:16:27.000Z",
+   "subreddit": "actutech"
+  },
+  {
+   "title": "Seb AI - a free AI chat with switchable models, no sign-up",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrpypo/",
+   "date": "2026-12-23T10:13:24.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "I made a free, one-click Codespace for trying Rattle (Rust-like language with compile-time proofs)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrpwgt/",
+   "date": "2026-12-23T10:09:26.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Free DeepSeek V4.1 Flash 1214 Abliterated API (FP8, Zero Data Retention, No Signup)",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yrpgog/",
+   "date": "2026-12-23T09:41:42.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "GitHub - autonomous-ai/Personal-AI-Computer: Open-source AI computer builds, from 2-GPU desktops to 8-GPU servers: CAD, BOM, BIOS and build guides. Get the case kit with PCIe risers, or ask us for a f",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1yrpfun/",
+   "date": "2026-12-23T09:40:11.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "Free DeepSeek V4.1 Flash 1214 Abliterated API (FP8, Zero Data Retention, No Signup)",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1yrp9ha/",
+   "date": "2026-12-23T09:28:43.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "I let Claude Opus 5.6 cook. Introducing Storelit, a free open source mockup and store asset generator",
+   "link": "https://www.reddit.com/r/developersIndia/comments/1yrp4vw/",
+   "date": "2026-12-23T09:20:09.000Z",
+   "subreddit": "developersIndia"
+  },
+  {
+   "title": "Which are the best image to 3D AIs that I can run locally on my PC, for free?",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1yrp31s/",
+   "date": "2026-12-23T09:16:41.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "A chrome extension that auto-saves claude chats locally for free (including incognito)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrojjp/",
+   "date": "2026-12-23T08:41:27.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Solo-built a free AI workspace that auto-picks the best model — would love honest feedback (roast welcome)",
+   "link": "https://www.reddit.com/r/developersIndia/comments/1yrobhg/",
+   "date": "2026-12-23T08:26:29.000Z",
+   "subreddit": "developersIndia"
+  },
+  {
+   "title": "Are we gonna get another free reset for Xmas?",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1yrnp60/",
+   "date": "2026-12-23T07:46:31.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "Added free scroll-driven 3D animation templates to the SaaS set built with Claude Code",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrn1k4/",
+   "date": "2026-12-23T07:04:51.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Anyone have experience orchestrating free local models?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yrm0s8/",
+   "date": "2026-12-23T06:02:53.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "New game ready free 3D packs generated in code with Claude: sci-fi weapons, spaceships, tanks, siege engines and more",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrkmq5/",
+   "date": "2026-12-23T04:44:09.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "The Canadian government just launched a free AI literacy course for beginners. Has anyone tried it yet?",
+   "link": "https://www.reddit.com/r/AIAssisted/comments/1yrk0d8/",
+   "date": "2026-12-23T04:08:28.000Z",
+   "subreddit": "AIAssisted"
+  },
+  {
+   "title": "Meet LaraLyra – Free AI Music Composition Software",
+   "link": "https://www.reddit.com/r/AI_Music/comments/1yrje3e/",
+   "date": "2026-12-23T03:35:02.000Z",
+   "subreddit": "AI_Music"
+  },
+  {
+   "title": "Video to ball-jointed mannequin in ComfyUI: drop in a dance clip, get a finished doll film with the original sound (free, open source)",
+   "link": "https://www.reddit.com/r/comfyui/comments/1yrjai2/",
+   "date": "2026-12-23T03:29:48.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "Opus 5.6 with 2X usage and free reset till 3rd Jan !!!!",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1yrj8bg/",
+   "date": "2026-12-23T03:26:33.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "I built a free scanner that checks if your store is ready for UCP checkout (Google AI Mode, Gemini, YouTube Ads)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yriwb5/",
+   "date": "2026-12-23T03:08:40.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "PSA Be careful with the free holiday reset button on Claude",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrhocf/",
+   "date": "2026-12-23T02:04:47.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I built nut-mate, a free browser tool that generates 3D-printable screws and nuts",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrhdjg/",
+   "date": "2026-12-23T01:49:56.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I NEED HELP WITH CLAUDE DUET'S FREE CREDITS!",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yrh405/",
+   "date": "2026-12-23T01:36:16.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I made a silly castle defence game solo with AI tools. Here's how, and there's a free demo",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrgw6r/",
+   "date": "2026-12-23T01:25:01.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I made a free checker that finds AI models about to be switched off in your code or n8n workflows",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yrfzkb/",
+   "date": "2026-12-23T00:38:40.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Anima Studio 3.0: place 3D mannequins, and Anima draws your scene (free, open source)",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yrf9v3/",
+   "date": "2026-12-23T00:04:43.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "I made a free Chrome extension to customize Claude AI's Christmas snow effect ☃️",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1yrewnt/",
+   "date": "2026-12-22T23:50:34.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "POV: MY SINCERE Reaction when trying Local LLM Models on your PC for the first time... (It's For free!)",
+   "link": "https://www.reddit.com/r/SillyTavernAI/comments/1yre8ip/",
+   "date": "2026-12-22T23:17:43.000Z",
+   "subreddit": "SillyTavernAI"
+  },
+  {
+   "title": "I built a free AI film studio with Claude Code. This is the 1.3 trailer, and what I learned shipping it",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yrdyfx/",
+   "date": "2026-12-22T23:04:29.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "IV Studio 1.3: my free, open-source film app that runs on your own ComfyUI. Inpainting and single-frame repair are new",
+   "link": "https://www.reddit.com/r/comfyui/comments/1yrdxd4/",
+   "date": "2026-12-22T23:03:09.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "LoomTrak v0.9.0 — a free, MIT-licensed retro tracker in Rust (XM / MOD / S3M / IT) now with a GRID step sequencer",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrdukf/",
+   "date": "2026-12-22T22:59:44.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "World models, in free-form natural language",
+   "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1yrdhqx/",
+   "date": "2026-12-22T22:42:57.000Z",
+   "subreddit": "ArtificialInteligence"
+  },
+  {
+   "title": "The new Gemini Helium and Sonnet 5.6 are offered in the Free Tier and are as good as if not better than Opus 5.5, which came out just 3 months ago (According to Intelligence Index)",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1yrcz3n/",
+   "date": "2026-12-22T22:19:17.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "I built a free virtual soundstage for ComfyUI, and 1.1.0 can put real green screen footage on the set",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yrc7zf/",
+   "date": "2026-12-22T21:46:23.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "free open-source cloth sim for AI-generated characters' outfits (three.js / Unity / Unreal)",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yrc1pv/",
+   "date": "2026-12-22T21:38:22.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I built a free virtual soundstage for ComfyUI, and 1.1.0 can put real green screen footage on the set",
+   "link": "https://www.reddit.com/r/comfyui/comments/1yrc177/",
+   "date": "2026-12-22T21:37:41.000Z",
+   "subreddit": "comfyui"
+  },
+  {
+   "title": "Free Anonymous Voice Browser for Meta's Muse Realtime Voices",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yrbu0p/",
+   "date": "2026-12-22T21:28:42.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Pro musician of 20+ years here! Just launched an AI music app for iOS that's 100% FREE through the end of the year.",
+   "link": "https://www.reddit.com/r/AI_Music/comments/1yrb7vy/",
+   "date": "2026-12-22T21:01:27.000Z",
+   "subreddit": "AI_Music"
+  },
+  {
+   "title": "I built 108 animated React 19 + Tailwind v4 widgets for dashboards, AI apps & gaming HUDs (12 free to copy-paste, no login)",
+   "link": "https://www.reddit.com/r/SideProject/comments/1yr9wvl/",
+   "date": "2026-12-22T20:04:25.000Z",
+   "subreddit": "SideProject"
+  },
+  {
+   "title": "Let’s free their daughter!",
+   "link": "https://www.reddit.com/r/ArtificialInteligence/comments/1yr9tv6/",
+   "date": "2026-12-22T20:00:56.000Z",
+   "subreddit": "ArtificialInteligence"
+  },
+  {
+   "title": "OpenProd: a completely free, open source music studio",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yr9rgn/",
+   "date": "2026-12-22T19:58:42.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "68 browser games and 31 free tools since October, one person with Claude Code. The setup that worked and what still goes wrong.",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yr9ijd/",
+   "date": "2026-12-22T19:48:06.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "I made a dependency-free plugin for DeepSeek Harness that lets you delete chats",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yr7mg8/",
+   "date": "2026-12-22T18:30:46.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "Big Tech shouldn’t own our AI memories. I’m building a free, private place to take them back.",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1yr7gxj/",
+   "date": "2026-12-22T18:24:40.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "What I learned building a desktop app around Claude Code sessions (free, open source)",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yr6tkx/",
+   "date": "2026-12-22T17:59:38.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "Are ChatGPT's free usage resets actually reducing our weekly allowance?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yr6kgz/",
+   "date": "2026-12-22T17:49:31.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Goats Not Included: a free Godot game for Steam's Sheep Fest, vibe coded with Claude and human-made assets",
+   "link": "https://www.reddit.com/r/aigamedev/comments/1yr6fi6/",
+   "date": "2026-12-22T17:43:57.000Z",
+   "subreddit": "aigamedev"
+  },
+  {
+   "title": "I made a free Claude Code plugin that tests your Flutter app as your actual customers",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yr602d/",
+   "date": "2026-12-22T17:26:43.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "decent free ai generator",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1yr5ivs/",
+   "date": "2026-12-22T17:08:13.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "I built a quiet campfire game with Claude Code. The hard part was the sound, because Claude can't hear it (free, in the browser)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yr5hw8/",
+   "date": "2026-12-22T17:07:11.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Antigravity's Claude Code importer leaves your project setup behind, so I built a free audit for it",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yr5dza/",
+   "date": "2026-12-22T17:02:52.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I built a free alternative to Wispr Flow",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yr4o8i/",
+   "date": "2026-12-22T16:34:51.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Scalable MatMul free language modeling on neuromorphic hardware",
+   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1yr372c/",
+   "date": "2026-12-22T15:34:52.000Z",
+   "subreddit": "LocalLLaMA"
+  },
+  {
+   "title": "Built a free tool that turns manual fixes to AI drafts into prompt rules and tests (looking for advice)",
+   "link": "https://www.reddit.com/r/PromptEngineering/comments/1yr2fmn/",
+   "date": "2026-12-22T15:03:28.000Z",
+   "subreddit": "PromptEngineering"
+  },
+  {
+   "title": "OpenAI is handing its customers to competitors for free.",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1yr1zne/",
+   "date": "2026-12-22T14:44:13.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "Latent Library 2.0 (free, runs offline)",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yr1mgk/",
+   "date": "2026-12-22T14:28:14.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Your GPU is busy. Start the next job anyway. (free GPU queue for coding agents)",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yr1io3/",
+   "date": "2026-12-22T14:23:34.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Open Pretraining Guide: a free beginner course on LLM pretraining, with exercises for one consumer GPU",
+   "link": "https://www.reddit.com/r/learnmachinelearning/comments/1yr0vt3/",
+   "date": "2026-12-22T13:55:55.000Z",
+   "subreddit": "learnmachinelearning"
+  },
+  {
+   "title": "I've developed a 3D posing app using free Gemini Hydrogen, and I'm looking for someone who has access to more advanced artificial intelligence tools to help me improve it.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yr0v6r/",
+   "date": "2026-12-22T13:55:07.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I vibecoded a free app that lets iPhones and Android phones print to any old USB printer",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yr0dkb/",
+   "date": "2026-12-22T13:31:31.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Free 8-part video breakdown: Anthropic Partner FDE Training, Course 2 (AI Fluency for Builders)",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yqzraa/",
+   "date": "2026-12-22T13:01:24.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "I built a free tool to find which local LLMs can run on your Mac",
+   "link": "https://www.reddit.com/r/LocalLLM/comments/1yqznck/",
+   "date": "2026-12-22T12:56:12.000Z",
+   "subreddit": "LocalLLM"
+  },
+  {
+   "title": "I built oops with Claude Code: a free undo button for when Claude deletes the wrong files",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yqywug/",
+   "date": "2026-12-22T12:16:25.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Answer your AI coding agents from Discord: Openbar 3.18 is out (free, Mac, Windows, Linux)",
+   "link": "https://www.reddit.com/r/AI_Tools_Land/comments/1yqy2rx/",
+   "date": "2026-12-22T11:28:31.000Z",
+   "subreddit": "AI_Tools_Land"
+  },
+  {
+   "title": "turns out there's 40+ hours of free ai education and it's kind of embarrassing how good it is",
+   "link": "https://www.reddit.com/r/PromptEngineering/comments/1yqwgg0/",
+   "date": "2026-12-22T09:47:16.000Z",
+   "subreddit": "PromptEngineering"
+  },
+  {
+   "title": "Quack — A free, tiny, lightning‑fast code editor. Written in Go. Available for all platforms, Linux, macOS, Windows, BSD.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yqvhxt/",
+   "date": "2026-12-22T08:45:24.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I built a free, open source Firefox extension to bulk delete ChatGPT conversations. I'd love your help testing it!",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yqvavg/",
+   "date": "2026-12-22T08:32:20.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Opus 5.6 is out, and Claude usage counts half until Jan 3. Your one free limit reset doesn't apply itself, and it expires Dec 24",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1yqv7kl/",
+   "date": "2026-12-22T08:26:23.000Z",
+   "subreddit": "Anthropic"
+  },
+  {
+   "title": "Open AI is offering free access to Skydive for an hour everyday till the 2nd of January, 2027.",
+   "link": "https://www.reddit.com/r/IndiaTech/comments/1yqsptz/",
+   "date": "2026-12-22T05:53:55.000Z",
+   "subreddit": "IndiaTech"
+  },
+  {
+   "title": "Anthropic gave us a Free Holiday reset. But will OpenAI do the same?",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yqsmig/",
+   "date": "2026-12-22T05:48:22.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Claude's 2x Usage + Free Reset is a lifesaver, especially with the Opus 5.6 launch! 🔥",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1yqslg3/",
+   "date": "2026-12-22T05:46:37.000Z",
+   "subreddit": "ClaudeAI"
+  },
+  {
+   "title": "Built a free browser tool (no uploads) to fix Claude Code settings.json gaps and spot which files ate your usage limit",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yqsf3f/",
+   "date": "2026-12-22T05:36:04.000Z",
+   "subreddit": "ClaudeCode"
+  },
+  {
+   "title": "a free, open-source app that lets you control your Windows PC by voice, using the AI you choose",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yqr4ej/",
+   "date": "2026-12-22T04:25:21.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "I built a free 30-second security check for vibe-coded apps and it immediately caught a bug on its own domain",
+   "link": "https://www.reddit.com/r/cursor/comments/1yqqjuh/",
+   "date": "2026-12-22T03:54:55.000Z",
+   "subreddit": "cursor"
+  },
+  {
+   "title": "Conecté 27 portales de datos abiertos de México directo a ChatGPT/Claude (gratis y por puro chisme ciudadano)",
+   "link": "https://www.reddit.com/r/mexico/comments/1yqojum/",
+   "date": "2026-12-22T02:12:08.000Z",
+   "subreddit": "mexico"
+  },
+  {
+   "title": "Solo-built a free portfolio tracker with an AI that knows your holdings. Here's what I learned in 6 months",
+   "link": "https://www.reddit.com/r/microsaas/comments/1yqnuw4/",
+   "date": "2026-12-22T01:36:22.000Z",
+   "subreddit": "microsaas"
+  },
+  {
+   "title": "Best Video Models to run on Google Colab (Free Tier)",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yqnp1n/",
+   "date": "2026-12-22T01:28:07.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Open-source Skydive alternative powered by your Ollama model (hands-free macOS control)",
+   "link": "https://www.reddit.com/r/ollama/comments/1yqnorb/",
+   "date": "2026-12-22T01:27:41.000Z",
+   "subreddit": "ollama"
+  },
+  {
+   "title": "Alguna ia que sirva para hacer una serie infantil 2d simple de estética pero que haga y cree la trama con prueba gratis ?",
+   "link": "https://www.reddit.com/r/InteligenciArtificial/comments/1yqnmog/",
+   "date": "2026-12-22T01:24:42.000Z",
+   "subreddit": "InteligenciArtificial"
+  },
+  {
+   "title": "Games with AI art get torn apart online, so I made a free tool that finds real game art for devs who can't afford an artist (Python, MIT)",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1yqn27p/",
+   "date": "2026-12-22T00:56:18.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "Codex/Claude controlls iPhone on Win11. For free",
+   "link": "https://www.reddit.com/r/codex/comments/1yql8uj/",
+   "date": "2026-12-21T23:32:05.000Z",
+   "subreddit": "codex"
+  },
+  {
+   "title": "I built a free Chrome extension that blocks AI content, AI Overviews, ads and trackers - feedback wanted",
+   "link": "https://www.reddit.com/r/chrome_extensions/comments/1yqkrnv/",
+   "date": "2026-12-21T23:09:53.000Z",
+   "subreddit": "chrome_extensions"
+  },
+  {
+   "title": "DeepSeek Flash 1214 is still free on Starter after the unlimited promo",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yqkmet/",
+   "date": "2026-12-21T23:03:16.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "When the party goes on without you! The situation in the free tiers",
+   "link": "https://www.reddit.com/r/ChatGPT/comments/1yqiwhk/",
+   "date": "2026-12-21T21:47:27.000Z",
+   "subreddit": "ChatGPT"
+  },
+  {
+   "title": "Is Deepseek web and mobile app free while Deepseek desktop on Windows/macOS is paid?",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yqhgnx/",
+   "date": "2026-12-21T20:45:30.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "I created a free multiplayer poker teacher web app that you can install on your devices like any other app",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yqh2yj/",
+   "date": "2026-12-21T20:29:16.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Introducing GeneaCheck Studio – A free, open-source genealogy application with optional local AI integration",
+   "link": "https://www.reddit.com/r/LLMDevs/comments/1yqgp4k/",
+   "date": "2026-12-21T20:13:33.000Z",
+   "subreddit": "LLMDevs"
+  },
+  {
+   "title": "OpenAI is handling free speed exactly how my mother warned me drug dealers would.",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1yqgfwt/",
+   "date": "2026-12-21T20:03:01.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "Can I combine free LLMs instead of paying for them?",
+   "link": "https://www.reddit.com/r/opencode/comments/1yqg762/",
+   "date": "2026-12-21T19:53:55.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "Codex or Claude first? I built a free Mac app that picks the plan with the most allowance about to expire",
+   "link": "https://www.reddit.com/r/codex/comments/1yqdav6/",
+   "date": "2026-12-21T17:57:35.000Z",
+   "subreddit": "codex"
+  },
+  {
+   "title": "Kling 4.5 gratuit et illimité 😭😭😥😥",
+   "link": "https://www.reddit.com/r/KlingAI_Videos/comments/1yqchon/",
+   "date": "2026-12-21T17:24:49.000Z",
+   "subreddit": "KlingAI_Videos"
+  },
+  {
+   "title": "Kling 4.5 gratuit et illimité 😭😭😥😥",
+   "link": "https://www.reddit.com/r/KlingAI_Videos/comments/1yqcf1s/",
+   "date": "2026-12-21T17:21:55.000Z",
+   "subreddit": "KlingAI_Videos"
+  },
+  {
+   "title": "Modelo LLM gratuito para app web?",
+   "link": "https://www.reddit.com/r/devsarg/comments/1yqb28s/",
+   "date": "2026-12-21T16:27:49.000Z",
+   "subreddit": "devsarg"
+  },
+  {
+   "title": "25M free DeepSeek V4.1 Flash tokens over the holidays + A Free LLM API for your apps that scale for each user you have",
+   "link": "https://www.reddit.com/r/opencode/comments/1yqa6m8/",
+   "date": "2026-12-21T15:52:42.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "I built a free extension to turn several ChatGPT chats into one PDF",
+   "link": "https://www.reddit.com/r/IndiaTech/comments/1yqa1kf/",
+   "date": "2026-12-21T15:46:49.000Z",
+   "subreddit": "IndiaTech"
+  },
+  {
+   "title": "I built a free SkyDive open-source : AI that uses your computer for you 🪂",
+   "link": "https://www.reddit.com/r/software/comments/1yq9z6j/",
+   "date": "2026-12-21T15:44:06.000Z",
+   "subreddit": "software"
+  },
+  {
+   "title": "Google lists Antigravity cloud coding agents on all individual plans, including Free",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1yq90yd/",
+   "date": "2026-12-21T15:04:14.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "[Free & Open Source] OpenNotes: iPad handwritten notes & PDF markup (\"no AI malarkey\", zero IAP/subscriptions, iCloud Drive + vector PDF export)",
+   "link": "https://www.reddit.com/r/iosapps/comments/1yq8j2j/",
+   "date": "2026-12-21T14:43:14.000Z",
+   "subreddit": "iosapps"
+  },
+  {
+   "title": "How can I use free third-party AI models/APIs in Antigravity, VS Code Agent, and OpenCode?",
+   "link": "https://www.reddit.com/r/opencode/comments/1yq6x98/",
+   "date": "2026-12-21T13:31:03.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "67.7 s lip sync with LatentSync 1.6 on one free Kaggle T4: upstream hit 29.2 GiB host RAM and produced nothing, 320-frame chunks finished in 56.9 min",
+   "link": "https://www.reddit.com/r/StableDiffusion/comments/1yq6lxx/",
+   "date": "2026-12-21T13:15:18.000Z",
+   "subreddit": "StableDiffusion"
+  },
+  {
+   "title": "Free AI tools that actually earned a permanent bookmark (and the free-tier catch with each)",
+   "link": "https://www.reddit.com/r/ChatGPTPro/comments/1yq6le3/",
+   "date": "2026-12-21T13:14:34.000Z",
+   "subreddit": "ChatGPTPro"
+  },
+  {
+   "title": "SoloVoice AI v1.0.14 — Free, open-source local AI voice isolation & speaker echo cancellation for Windows",
+   "link": "https://www.reddit.com/r/software/comments/1yq5xjy/",
+   "date": "2026-12-21T12:40:04.000Z",
+   "subreddit": "software"
+  },
+  {
+   "title": "Is there a way to get ChatGPT Plus for Free (or reduced)",
+   "link": "https://www.reddit.com/r/beermoneyuk/comments/1yq4h8k/",
+   "date": "2026-12-21T11:17:55.000Z",
+   "subreddit": "beermoneyuk"
+  },
+  {
+   "title": "Paid for Plus in the iOS app on a new account, but the account still shows Free and I can't cancel. Help?",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1yq4dxj/",
+   "date": "2026-12-21T11:12:08.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "I vibecoded a free, open-source WebMIDI backup & storage manager for the Teenage Engineering EP-133 K.O. II",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yq41vc/",
+   "date": "2026-12-21T10:51:36.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 is free for everyone on Perch today",
+   "link": "https://www.reddit.com/r/DeepSeek/comments/1yq2a5e/",
+   "date": "2026-12-21T08:57:27.000Z",
+   "subreddit": "DeepSeek"
+  },
+  {
+   "title": "Ero new gpt app free $5",
+   "link": "https://www.reddit.com/r/beermoneyuk/comments/1yq1qix/",
+   "date": "2026-12-21T08:21:01.000Z",
+   "subreddit": "beermoneyuk"
+  },
+  {
+   "title": "I made a local MCP server so free-tier Claude can read your local files/folders without uploads",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1yq1i2m/",
+   "date": "2026-12-21T08:05:42.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Suno says I won my $288 dispute. My bank says I lost. I'm on the Free plan and still haven't gotten my money back. What now?",
+   "link": "https://www.reddit.com/r/AI_Music/comments/1yq05lz/",
+   "date": "2026-12-21T06:41:49.000Z",
+   "subreddit": "AI_Music"
+  },
+  {
+   "title": "Suno says I won my $288 dispute. My bank says I lost. I'm on the Free plan and still haven't gotten my money back. What now?",
+   "link": "https://www.reddit.com/r/SunoAI/comments/1yq04i1/",
+   "date": "2026-12-21T06:39:52.000Z",
+   "subreddit": "SunoAI"
+  },
+  {
+   "title": "Gemini refuses to help installing Windows HEVC video code for free, trying to FUD gaslight you about \"trojans,\" and unprompted steering you to trash like VLC, even if you wanting a proper system wide ",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1yq0311/",
+   "date": "2026-12-21T06:37:22.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "App Store subscription active but Claude still shows Free",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1ypz96x/",
+   "date": "2026-12-21T05:48:03.000Z",
+   "subreddit": "Anthropic"
+  },
+  {
+   "title": "What are some genuinely useful free tools everyone should explore?",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1ypysx5/",
+   "date": "2026-12-21T05:21:51.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "I built an open-source clone of OpenAI's Skydive that runs on Win/Mac/Linux using free models + Ollama",
+   "link": "https://www.reddit.com/r/software/comments/1ypsv56/",
+   "date": "2026-12-21T00:05:52.000Z",
+   "subreddit": "software"
+  },
+  {
+   "title": "Gemini now refuses to paste free bible passages",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1ypshji/",
+   "date": "2026-12-20T23:50:21.000Z",
+   "subreddit": "GeminiAI"
+  },
+  {
+   "title": "is deepseek v4.1 flash free a disguised muse ember 1.1?",
+   "link": "https://www.reddit.com/r/opencode/comments/1ypr5kb/",
+   "date": "2026-12-20T22:44:00.000Z",
+   "subreddit": "opencode"
+  },
+  {
+   "title": "How are people on the Free / Plus ($8) tiers handling custom Anthropic API keys now that BYOK starts at Premium ($30/mo)?",
+   "link": "https://www.reddit.com/r/cursor/comments/1ypr415/",
+   "date": "2026-12-20T22:41:47.000Z",
+   "subreddit": "cursor"
+  },
+  {
+   "title": "Shipped a free offline desktop/Android chess club (Tauri v2 + local Maia-2 WebGPU + Stockfish 19 WASM)",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ypqrnv/",
+   "date": "2026-12-20T22:25:06.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Looking for AI Music artists to feature on our radio stations for free.",
+   "link": "https://www.reddit.com/r/AI_Music/comments/1ypq4vh/",
+   "date": "2026-12-20T21:55:41.000Z",
+   "subreddit": "AI_Music"
+  },
+  {
+   "title": "Made a local MCP server for free Claude tier peeps to let Claude read local files/folders",
+   "link": "https://www.reddit.com/r/coolgithubprojects/comments/1ypnxi4/",
+   "date": "2026-12-20T20:14:32.000Z",
+   "subreddit": "coolgithubprojects"
+  },
+  {
+   "title": "Free demo: OpenAI-compatible inference server, chat in the browser or use the API (no sign-up)",
+   "link": "https://www.reddit.com/r/Qwen_AI/comments/1ypni97/",
+   "date": "2026-12-20T19:56:35.000Z",
+   "subreddit": "Qwen_AI"
+  },
+  {
+   "title": "How can I make better Roblox studio based horror shorts using claude pro and chatgpt+ and blender using less tokens and a good output also give that I use a macbook M5 air 512gb 16gb unified memory , ",
+   "link": "https://www.reddit.com/r/AIToolsPromptWorkflow/comments/1ypmw2h/",
+   "date": "2026-12-20T19:29:40.000Z",
+   "subreddit": "AIToolsPromptWorkflow"
+  },
+  {
+   "title": "Has the image generation quality of the free version of ChatGPT deteriorated incredibly?",
+   "link": "https://www.reddit.com/r/OpenAI/comments/1ypl3df/",
+   "date": "2026-12-20T18:13:53.000Z",
+   "subreddit": "OpenAI"
+  },
+  {
+   "title": "Free AI alternatives to Claude for making detailed study notes from multiple large PDFs?",
+   "link": "https://www.reddit.com/r/AIAssisted/comments/1ypkwdt/",
+   "date": "2026-12-20T18:05:27.000Z",
+   "subreddit": "AIAssisted"
+  },
+  {
+   "title": "I built a free Windows app that lets Gemini Chat work on your local coding projects",
+   "link": "https://www.reddit.com/r/Bard/comments/1ypktdn/",
+   "date": "2026-12-20T18:01:54.000Z",
+   "subreddit": "Bard"
+  },
+  {
+   "title": "I run a free OpenAI-compatible LLM API. The limits that keep it free, and one I got wrong",
+   "link": "https://www.reddit.com/r/LLMDevs/comments/1ypkr1h/",
+   "date": "2026-12-20T17:59:33.000Z",
+   "subreddit": "LLMDevs"
+  },
+  {
+   "title": "Dots went from Pro to Plus in two months. Is Free next?",
+   "link": "https://www.reddit.com/r/AI_Agents/comments/1ypkfgg/",
+   "date": "2026-12-20T17:45:09.000Z",
+   "subreddit": "AI_Agents"
+  },
+  {
+   "title": "zerotap can now control your phone hands-free",
+   "link": "https://www.reddit.com/r/AIAssisted/comments/1ypk0sj/",
+   "date": "2026-12-20T17:27:15.000Z",
+   "subreddit": "AIAssisted"
+  },
+  {
+   "title": "Muse Glimmer 1.5 Q4 KV Cache is basically free",
+   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1ypfqdi/",
+   "date": "2026-12-20T14:15:33.000Z",
+   "subreddit": "LocalLLaMA"
+  },
+  {
+   "title": "Over two days, I vibed a zombie survival game where you fight through actual streets in cities around the world. You can play it free in your browser.",
+   "link": "https://www.reddit.com/r/vibecoding/comments/1ypeoi3/",
+   "date": "2026-12-20T13:22:36.000Z",
+   "subreddit": "vibecoding"
+  },
+  {
+   "title": "Free-first AI image and video tools that are actually usable without paying, plus the cheapest paid steps (checked 20 Dec 2026)",
+   "link": "https://www.reddit.com/r/generativeAI/comments/1ypch7q/",
+   "date": "2026-12-20T11:12:42.000Z",
+   "subreddit": "generativeAI"
+  },
+  {
+   "title": "Facing issue while Getting 3 day free trail.",
+   "link": "https://www.reddit.com/r/HiggsfieldAI/comments/1ypc58c/",
+   "date": "2026-12-20T10:51:09.000Z",
+   "subreddit": "HiggsfieldAI"
+  },
+  {
+   "title": "This time I tested Helium on Pinpoint-eval which compares the top free-tier models' capabilities to pinpoint where everyday travel photos were taken.",
+   "link": "https://www.reddit.com/r/GeminiAI/comments/1ypbx48/",
+   "date": "2026-12-20T10:35:55.000Z",
+   "subreddit": "GeminiAI"
+  }
+ ]
+}
